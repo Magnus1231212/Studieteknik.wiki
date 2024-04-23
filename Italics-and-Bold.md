@@ -1,1 +1,1 @@
-![1][https://github.com/Magnus1231212/Studieteknik/blob/main/1.PNG]
+![1](https://github.com/Magnus1231212/Studieteknik/blob/main/1.PNG)
