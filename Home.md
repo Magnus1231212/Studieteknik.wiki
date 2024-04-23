@@ -9,4 +9,4 @@ Markdown [Tutorial](https://www.markdowntutorial.com/)
 * [Lists](https://github.com/Magnus1231212/Studieteknik/wiki/Lists)
 * [Paragraphs](https://github.com/Magnus1231212/Studieteknik/wiki/Paragraphs)
 
-[My Board]()
+[My Board](https://github.com/users/Magnus1231212/projects/1/views/1)
