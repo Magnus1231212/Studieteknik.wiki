@@ -7,5 +7,6 @@ Markdown [Tutorial](https://www.markdowntutorial.com/)
 * [Images]()
 * [Blockquotes]()
 * [Lists]()
-* [Paragraphs]()  
+* [Paragraphs]()
+
 [My Board]()
