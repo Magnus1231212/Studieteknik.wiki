@@ -1,0 +1,1 @@
+![2](https://github.com/Magnus1231212/Studieteknik/blob/main/2.PNG)
