@@ -14,11 +14,11 @@ Markdown [Tutorial](https://www.markdowntutorial.com/)
 Softwareudviklingsmodel:
 
 * Øvelse 1
- * 1
- * 2
- * 3
+  * 1
+  * 2
+  * 3
 
 * Øvelse 2
- * 1
- * 2
- * 3
+  * 1
+  * 2
+  * 3
