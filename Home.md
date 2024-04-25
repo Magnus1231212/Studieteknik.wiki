@@ -14,9 +14,9 @@ Markdown [Tutorial](https://www.markdowntutorial.com/)
 Softwareudviklingsmodel:
 
 * Øvelse 1
-  * 1
-  * 2
-  * 3
+  * Agil fordi det er et internt projekt 
+  * Vandsfald fordi det er et spil og der kan godt blive ændret meget hen af vejen
+  * Agil fordi det allerede er fuldt planlagt
 
 * Øvelse 2
   * 1
