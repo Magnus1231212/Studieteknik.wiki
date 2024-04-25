@@ -22,4 +22,9 @@ Softwareudviklingsmodel:
   * Agile men man spare tid ved at skære ligegyldige ting af
   * Agile men medarbejde baseret (medarbejderne styre det)
   * Andre Agile metoder
-    * Kanban, DSDM, Crystal, XP, SAFe og Scrum
+    * Kanban
+    * DSDM
+    * Crystal
+    * XP
+    * SAFe
+    * Scrum
