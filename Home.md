@@ -10,3 +10,15 @@ Markdown [Tutorial](https://www.markdowntutorial.com/)
 * [Paragraphs](https://github.com/Magnus1231212/Studieteknik/wiki/Paragraphs)
 
 [My Board](https://github.com/users/Magnus1231212/projects/1/views/1)
+
+Softwareudviklingsmodel:
+
+* Øvelse 1
+ * 1
+ * 2
+ * 3
+
+* Øvelse 2
+ * 1
+ * 2
+ * 3
