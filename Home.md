@@ -31,7 +31,7 @@ Softwareudviklingsmodel:
 
 Use Case:
 
-![UseCase]()
+![UseCase](https://github.com/Magnus1231212/Studieteknik/blob/main/UseCase.png)
 
 WireFrame:
 
