@@ -35,8 +35,12 @@ Use Case:
 
 WireFrame:
 
-![WireFrame]()
+![WireFrame](https://github.com/Magnus1231212/Studieteknik/blob/main/WireFrame.png)
 
 Mockup:
 
-![Mockup]()
+![Mockup](https://github.com/Magnus1231212/Studieteknik/blob/main/Markup.png)
+
+Prototype:
+
+![Prototype](https://github.com/Magnus1231212/Studieteknik/blob/main/Prototype.png)
