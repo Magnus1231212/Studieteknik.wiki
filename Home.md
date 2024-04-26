@@ -28,3 +28,15 @@ Softwareudviklingsmodel:
     * XP
     * SAFe
     * Scrum
+
+Use Case:
+
+![UseCase]()
+
+WireFrame:
+
+![WireFrame]()
+
+Mockup:
+
+![Mockup]()
