@@ -53,4 +53,4 @@ Backlog:
 User Stories:
 
 * Som administrator opretter jeg en database ved hjælp af den intallered database server
-* Som administrator insætter jeg data ved hjælp a exel ark som bliver uploaded til database serveren
+* Som administrator insætter logger jeg ind på phpmyadmin og går til upload siden og uploader det tildelte exel ark til web interfaced til den ny oprettede database
