@@ -44,3 +44,7 @@ Mockup:
 Prototype:
 
 ![Prototype](https://github.com/Magnus1231212/Studieteknik/blob/main/Prototype.png)
+
+Backlog:
+
+* [Produkt backlog]()
