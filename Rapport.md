@@ -2,7 +2,7 @@
 
 * Produkt backlog - **Brugervejledning og eksempel**
 
-* Jeres tildelt opgave I udviklingsprocessen(sprint board) - **Teknisk beskrivelse af programmet**
+* Jeres tildelt opgave I udviklingsprocessen - **Teknisk beskrivelse af programmet**
 
 * Use case - **Problemanalyse**
 
