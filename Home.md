@@ -49,3 +49,8 @@ Backlog:
 
 * [Produkt Backlog](https://github.com/Magnus1231212/Studieteknik/blob/main/pbacklog.png)
 * [Sprint Backlog](https://github.com/users/Magnus1231212/projects/2)
+
+User Stories:
+
+* Opret Database
+* Inset Data
