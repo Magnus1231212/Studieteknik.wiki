@@ -1,5 +1,3 @@
-# Øvelse 1
-
 * Krav fra kunden - **Problemstilling og baggrund**
 
 * Produkt backlog - **Brugervejledning og eksempel**
