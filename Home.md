@@ -52,5 +52,5 @@ Backlog:
 
 User Stories:
 
-* Opret Database
-* Inset Data
+* Som administrator opretter jeg en database ved hjælp af den intallered database server
+* Som administrator insætter jeg data ved hjælp a exel ark som bliver uploaded til database serveren
