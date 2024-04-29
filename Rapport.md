@@ -8,4 +8,4 @@
 
 * Mockup - **Brugervejledning og eksempel**
 
-* Hvis prototype udskiftes med rigtig kode implementeretmed Visual Studio IDE eller Code - **Afprøvning**
+* Hvis prototype udskiftes med rigtig kode implementeretmed Visual Studio IDE eller Code - **Bilag**
