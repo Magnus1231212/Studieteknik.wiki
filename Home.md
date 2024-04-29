@@ -54,3 +54,8 @@ User Stories:
 
 * Som administrator opretter jeg en database ved hjælp af den intallered database server
 * Som administrator insætter logger jeg ind på phpmyadmin og går til upload siden og uploader det tildelte exel ark til web interfaced til den ny oprettede database
+
+Raportskrivning:
+
+* [Forside](https://github.com/Magnus1231212/Studieteknik/wiki/Forside)
+* [Rapport](https://github.com/Magnus1231212/Studieteknik/wiki/Rapport)
