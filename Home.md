@@ -47,4 +47,5 @@ Prototype:
 
 Backlog:
 
-* [Produkt backlog](https://github.com/Magnus1231212/Studieteknik/blob/main/pbacklog.png)
+* [Produkt Backlog](https://github.com/Magnus1231212/Studieteknik/blob/main/pbacklog.png)
+* [Sprint Backlog](https://github.com/users/Magnus1231212/projects/2)
